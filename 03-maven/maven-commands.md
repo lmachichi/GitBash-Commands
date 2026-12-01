@@ -31,11 +31,6 @@
 
 grep -nE 'java.version|maven.compiler.release|spring-boot-starter-parent' pom.xml
 
-## Notes
-
-./mvnw utilise le Maven Wrapper.
-Sur Git Bash, préférer ./mvnw aux syntaxes PowerShell.
-
 ## Diagnostic Maven
 
 ```bash
