@@ -40,6 +40,25 @@ Les scripts shell automatisent les opérations répétitives.
 
 Exécuter les scripts depuis la racine du projet concerné.
 
+## Application web
+
+L'application web se trouve à la racine du dépôt. Elle lit les fichiers Markdown des dossiers de catégories : ces fichiers restent la source de référence des commandes.
+
+Pour lancer le site sur ton ordinateur, vérifie que Node.js est installé, puis ouvre un terminal dans ce dossier et exécute :
+
+```bash
+node server.js
+```
+
+Ouvre ensuite `http://localhost:8000` dans ton navigateur. Le petit serveur local permet au navigateur de charger les fichiers Markdown sans installer de dépendance.
+
+Pour publier le site avec GitHub Pages :
+
+1. Ouvre **Settings** dans le dépôt GitHub.
+2. Dans **Pages**, choisis **Deploy from a branch**.
+3. Sélectionne la branche `main` et le dossier `/(root)`, puis clique sur **Save**.
+4. GitHub affichera l'adresse du site dans la même page après la publication.
+
 ## Sécurité
 
 - Ne jamais enregistrer de mots de passe dans les fichiers Markdown.
