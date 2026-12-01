@@ -1,0 +1,26 @@
+# IDE
+.idea/
+.vscode/
+
+# Environnement et secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Historique personnel
+gitbash-history.txt
+
+# Java / Maven
+target/
+*.class
+
+# Logs
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
